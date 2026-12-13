@@ -1,0 +1,2 @@
+# Hybrid pool: direct egress is used whenever every proxy is banned/dead.
+# Replace with your own proxies (host:port or scheme://user:pass@host:port).
